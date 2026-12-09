@@ -1,4 +1,6 @@
-# Ssarta2.github.ioHi, 
+# Ssarta2.github.io
+
+Hi, 
 
 I'm Cory Ebert 👋
 
