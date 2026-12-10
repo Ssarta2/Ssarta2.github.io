@@ -30,7 +30,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 • Overview: Architected a custom chaining hash table from scratch for O(1) package lookups and implemented a greedy nearest-neighbor routing heuristic with real-time timestamp tracking to optimize multi-truck delivery under strict mileage and deadline constraints.
 • Key Results: Completed full multi-truck route delivery in 99.00 miles (well under the 140-mile limit) with an interactive CLI for real-time package status snapshots.
 • Tech Stack: Python, Custom Hash Tables, Greedy Nearest-Neighbor Algorithms, CSV Data Parsing
-• Project Link: View Repository / Live Demo
+
 
 3. AI Optimization & Tuning Pipeline (D682)
 
@@ -67,7 +67,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 
 • Overview: Built an object-oriented C++ application from scratch to parse, store, and manage student academic records using dynamic memory allocation, pointer arrays, automated data validation, and custom destructors.
 • Tech Stack: C++, Object-Oriented Programming (OOP), Dynamic Memory Management, Git
-• Project Link: View Repository / Live Demo
+
 
 🎓 Education
 
