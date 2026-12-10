@@ -42,7 +42,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 
 • Overview: Built an end-to-end machine learning pipeline covering data preprocessing, feature engineering, predictive modeling, and rigorous performance evaluation.
 • Tech Stack: Python, Scikit-Learn, Pandas, NumPy
-• Project Link: View Repository / Live Demo
+• Project Link: https://github.com/Ssarta2/D683-Advanced-AI-and-ML.git
 
 5. Multithreaded Internationalization & Cloud Microservice (D387)
 
