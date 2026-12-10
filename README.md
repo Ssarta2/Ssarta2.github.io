@@ -23,7 +23,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 • Overview: Engineered a HIPAA-compliant Random Forest ensemble trained on 101,766 diabetic patient encounters across 130 facilities (utilizing mode imputation, one-hot encoding, Z-score scaling, and Stratified K-Fold tuning) to flag 30-day readmission risks at discharge.
 • Key Results: Achieved <2.5s inference latency to target a 15% readmission reduction.
 • Tech Stack: Python 3.11, Scikit-Learn, Pandas, NumPy, HL7/FHIR REST API
-• Project Link: View Repository / Live Demo
+
 
 2. Logistics Routing & Package Optimization Engine (C950)
 
