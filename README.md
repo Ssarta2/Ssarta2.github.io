@@ -61,7 +61,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 
 • Overview: Developed a full-stack inventory tracking web application using the Spring Framework and Thymeleaf templates with custom object-oriented models, repository layers, and business-rule validators to prevent inventory underflows and overflows.
 • Tech Stack: Java, Spring Framework, Spring MVC, Thymeleaf, HTML/CSS, SQL
-• Project Link: View Repository / Live Demo
+• https://github.com/Ssarta2/D287-Java-Frameworks.git
 
 8. Student Roster & Academic Records System (C867)
 
