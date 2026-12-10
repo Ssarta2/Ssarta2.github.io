@@ -36,7 +36,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 
 • Overview: Designed and implemented an artificial intelligence optimization workflow focused on systematic model tuning, hyperparameter optimization, and prompt engineering to improve output accuracy and computational efficiency.
 • Tech Stack: Python, AI Optimization, Prompt Engineering, Model Evaluation
-• Project Link: https://github.com/Ssarta2/air-qualityoptimization.git
+• Project Link: https://github.com/Ssarta2/D682-AI-Optimization-for-Computer-Scientists.git
 
 4. Advanced AI & Machine Learning Solution (D683)
 
