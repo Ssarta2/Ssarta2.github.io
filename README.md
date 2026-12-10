@@ -55,7 +55,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 
 • Overview: Engineered a RESTful back-end service using Java and Spring Boot to power an e-commerce vacation booking platform, implementing relational entity mapping, input validation, and database persistence for customers, carts, excursions, and checkouts.
 • Tech Stack: Java, Spring Boot, Spring Data JPA, MySQL, REST APIs
-• Project Link: View Repository / Live Demo
+• https://github.com/Ssarta2/D288-Back-End-Programming.git
 
 7. Inventory Management Web Application (D287)
 
