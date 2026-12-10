@@ -49,7 +49,7 @@ Results-driven Healthcare Systems & Data Professional with 15 years of progressi
 • Overview: Upgraded a full-stack Spring Boot and Angular hospitality application to support global users with concurrent multithreading (ExecutorService), English/French localization resource bundles, multi-time-zone schedule conversions, and multi-currency pricing.
 • Key Results: Packaged the full-stack application into a portable Docker container for cloud deployment.
 • Tech Stack: Java, Spring Boot, Multithreading, Angular, TypeScript, Docker
-• Project Link: View Repository / Live Demo
+• https://github.com/Ssarta2/D387-Advanced-Java.git
 
 6. Enterprise E-Commerce Back-End Service (D288)
 
